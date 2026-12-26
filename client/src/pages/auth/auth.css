@@ -1,0 +1,13 @@
+﻿.auth { min-height: 100svh; display: grid; place-items: center; padding: 16px;
+  background: #0f4c5c; font-family: system-ui, "Khmer OS", sans-serif; text-align: left; }
+.auth form { width: min(360px, 100%); display: grid; gap: 14px; padding: 28px;
+  background: #fff; color: #172a30; border-top: 8px solid #f2b134; border-radius: 8px; }
+.auth h1 { font-size: 1.4rem; margin: 0; color: #172a30; letter-spacing: 0; }
+.auth label { display: grid; gap: 4px; }
+.auth input { font: inherit; padding: 10px; border: 1px solid #9aabb0; border-radius: 4px;
+  background: #fff; color: #172a30; }
+.auth button { font: inherit; font-weight: 600; padding: 11px; border: 0; border-radius: 4px;
+  background: #f2b134; color: #172a30; cursor: pointer; }
+.auth :focus-visible { outline: 3px solid #0f4c5c; outline-offset: 2px; }
+.auth [role="alert"] { margin: 0; color: #a61b1b; }
+.auth a { color: #0f4c5c; }
