@@ -23,26 +23,6 @@ Final project — Group SW33, Team 01
 
 ចំណាំ៖ folder ខ្លះជាផែនការ ហើយនឹងបន្ថែមពេលសរសេរកូដ។
 
-## Setup
-
-1. `git clone <URL>` រួច `git checkout dev`
-2. បង្កើត database `bus_booking` ហើយ run `server/database/schema.sql`
-3. Copy `server/.env.example` ទៅ `server/.env` ហើយបំពេញតម្លៃរបស់ខ្លួន
-4. Run server៖
-
-```bash
-cd server
-npm install
-node src/server.js
-```
-
-5. Run client (terminal ថ្មី)៖
-
-```bash
-cd client
-npm install
-npm run dev
-```
 
 ## API
 
@@ -67,7 +47,3 @@ npm run dev
 | Kep Sophavisanna (Assistant) | ជួយ Core, បុគ្គលិក, ការកក់, Test, ឯកសារ |
 | Vy Vannarong | ស្វែងរក, កក់, ទូទាត់, QR, Refund |
 | Sim Soenghly, La Kimmeng | រថយន្ត, ផ្លូវ, កាលវិភាគ, Dashboard, Report |
-
-## Note
-
-`allowPublicKeyRetrieval: true` ក្នុង `db.js` ប្រើសម្រាប់ localhost ប៉ុណ្ណោះ។
