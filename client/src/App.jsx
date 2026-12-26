@@ -7,7 +7,7 @@ import RoutesPage from "./pages/admin/RoutesPage";
 import Schedules from "./pages/admin/Schedules";
 import Dashboard from "./pages/admin/Dashboard";
 import Staff from "./pages/admin/Staff";
-import "./app.css";
+import "./App.css";
 
 const admin = [
   ["/dashboard", "Dashboard", Dashboard],
